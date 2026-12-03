@@ -1,7 +1,5 @@
 # OrbitSynth — Gravitational N-Body Music & Physics Sequencer
 
-**Live Deployed Application:** `[Paste your Vercel URL here after deploying]`
-
 ## Project Idea Description
 
 **OrbitSynth** is an interactive browser-based cosmic physics sandbox and polyphonic music synthesizer built with React, HTML5 Canvas, and the Web Audio API.
