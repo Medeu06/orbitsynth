@@ -16,9 +16,3 @@ Rather than functioning as a conventional form, dashboard, or static game, Orbit
 - **Graphics & Physics:** HTML5 2D Canvas with custom sub-stepped Newtonian gravity integration
 - **Audio Engine:** Native Web Audio API (dual-oscillator synthesis, low-pass dynamic filtering, stereo feedback delay)
 - **Styling:** Responsive dark-mode glassmorphism CSS (`Space Grotesk` & `JetBrains Mono`)
-
-## Local Development
-
-```bash
-npm install
-npm run dev
